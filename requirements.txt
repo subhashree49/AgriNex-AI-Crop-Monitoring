@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+requests
+Pillow
+librosa
+soundfile
+os
+json
+math
+datetime
+BytesIO
+time
+st
